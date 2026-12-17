@@ -1,0 +1,9 @@
+---
+title: "[Short title]"
+date: "YYYY-MM-DD"
+categories: [act-4, jossavannet]   # [NEEDS CONFIRMATION: your tags]
+description: "One sentence."
+---
+
+Two to five plain sentences. State what is a plan, what is a question, and what is a result.
+Mark gaps as [NEEDS CONFIRMATION: ...].
