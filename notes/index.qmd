@@ -1,8 +1,0 @@
----
-title: "Notes"
-listing:
-  contents: "*.qmd"
-  sort: "date desc"
-  type: default
-  fields: [date, title, description, categories]
----
